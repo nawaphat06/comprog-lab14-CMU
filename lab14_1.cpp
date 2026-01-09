@@ -6,12 +6,16 @@ void insertionSort(T d[],int N){
 	for(int i = 1; i < N;i++){
 		T temp = d[i];
 		int j = i - 1;
+		cout << "temp (d[i]): " << temp << endl;
 
 		while(j >= 0 && d[j] < temp){
 			d[j + 1] = d[j];
+			cout << "d[j+1] (swap) : " << d[j + 1] << endl;
+			cout << "d[j] : " << d[j] << endl;
 			j--;
 		}
 		d[j + 1] = temp;
+		cout << "d[j+1] = d[i] : " << d[j+1] << endl;
 
 		cout << "Pass " << i << ':'; 
 		for(int i = 0; i < N;i++){
